@@ -1,0 +1,49 @@
+id: upload
+name: "Upload U.F.O."
+width: 17
+height: 6
+hp: 85
+bonus_points: 4500
+intro_taunt: "UPLOADING VIRUS..."
+weak_point:
+  x: 8
+  y: 1
+  char: "O"
+  damage_multiplier: 2.0
+attacks:
+  - sweep
+attack_interval_ticks: 80
+move_speed: 2
+colors:
+  body: 11
+  weak: 12
+  attack: 13
+frames:
+  idle:
+    - "    .-------.    "
+    - "   /  O     O  \\   "
+    - "  |      ^      |  "
+    - "  |    \\___/    |  "
+    - "   \\___________/   "
+    - "                   "
+  attack:
+    - "    .-------.    "
+    - "   /  >     <  \\   "
+    - "  |      ^      |  "
+    - "  |    \\=O=/    |  "
+    - "   \\_____|_____/   "
+    - "         |          "
+  hit:
+    - "    .-------.    "
+    - "   /  X     X  \\   "
+    - "  |      ^      |  "
+    - "  |    \\***/    |  "
+    - "   \\___________/   "
+    - "                   "
+  death:
+    - "    .-------.    "
+    - "   /  *     *  \\   "
+    - "  |      *      |  "
+    - "  |    \\***/    |  "
+    - "   \\***********/   "
+    - "     ********       "

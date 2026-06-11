@@ -1,0 +1,64 @@
+# Boss 5 — Warez Wolf (mini-boss difficulty spike preview at level 5)
+
+id: warez
+name: "Warez Wolf"
+width: 17
+height: 7
+hp: 100
+bonus_points: 5000
+intro_taunt: "Pirates NEVER DIE."
+
+weak_point:
+  x: 8
+  y: 1
+  char: "O"
+  damage_multiplier: 2.0
+
+attacks:
+  - spawn
+  - spray
+
+attack_interval_ticks: 75
+move_speed: 1
+
+colors:
+  body: 8
+  weak: 12
+  attack: 13
+
+frames:
+  idle:
+    - "      /\\ /\\      "
+    - "     |  O O  |     "
+    - "    /|   ^   |\\    "
+    - "   |   \\___/   |   "
+    - "    \\___________/   "
+    - "                     "
+    - "                     "
+
+  attack:
+    - "      /\\ /\\      "
+    - "     |  > <  |     "
+    - "    /|   ^   |\\    "
+    - "   |   \\=O=/   |   "
+    - "    \\____|_____/   "
+    - "         |          "
+    - "                     "
+
+  hit:
+    - "      /\\ /\\      "
+    - "     |  X X  |     "
+    - "    /|   ^   |\\    "
+    - "   |   \\*** /   |   "
+    - "    \\___________/   "
+    - "                     "
+    - "                     "
+
+  death:
+    - "      /\\ /\\      "
+    - "     |  * *  |     "
+    - "    /|   *   |\\    "
+    - "   |   \\***/   |   "
+    - "    \\*********/   "
+    - "      *******       "
+    - "                     "

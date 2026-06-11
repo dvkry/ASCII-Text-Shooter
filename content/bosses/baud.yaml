@@ -1,0 +1,50 @@
+id: baud
+name: "Baud Beast"
+width: 15
+height: 6
+hp: 70
+bonus_points: 4000
+intro_taunt: "2400 BAUD ONLY!"
+weak_point:
+  x: 7
+  y: 2
+  char: "^"
+  damage_multiplier: 2.0
+attacks:
+  - spray
+  - spawn
+attack_interval_ticks: 85
+move_speed: 1
+colors:
+  body: 9
+  weak: 12
+  attack: 13
+frames:
+  idle:
+    - "   /=======\\   "
+    - "  |  O   O  |  "
+    - "  |    ^    |  "
+    - "  |   /_\\   |  "
+    - "   \\_______/   "
+    - "               "
+  attack:
+    - "   /=======\\   "
+    - "  |  >   <  |  "
+    - "  |    ^    |  "
+    - "  |   \\O/   |  "
+    - "   \\___|___/   "
+    - "       |        "
+  hit:
+    - "   /=======\\   "
+    - "  |  X   X  |  "
+    - "  |    ^    |  "
+    - "  |   /**\\   |  "
+    - "   \\_______/   "
+    - "               "
+  death:
+    - "   /=======\\   "
+    - "  |  *   *  |  "
+    - "  |    *    |  "
+    - "  |   \\*/   |  "
+    - "   \\***** */   "
+    - "    *******     "

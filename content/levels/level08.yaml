@@ -1,0 +1,18 @@
+id: 8
+name: PHREAK
+music_track: track_04
+star_speed: [3, 5, 7]
+spawn_interval: 30
+max_enemies: 16
+wave_quota: 60
+enemy_weights:
+  grunt: 25
+  weaver: 15
+  gunner: 30
+  tank: 20
+  mine: 10
+obstacle_density: 0.09
+powerup_drop_chance: 0.12
+boss_id: phreak
+perfect_clear_bonus: 8500
+speed_multiplier: 1.35

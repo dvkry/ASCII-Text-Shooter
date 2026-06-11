@@ -1,0 +1,45 @@
+id: modem
+name: "Modem King"
+width: 15
+height: 5
+hp: 60
+bonus_points: 3500
+intro_taunt: "DIALING YOUR DOOM..."
+weak_point:
+  x: 7
+  y: 1
+  char: "O"
+  damage_multiplier: 2.0
+attacks:
+  - aimed
+attack_interval_ticks: 90
+move_speed: 1
+colors:
+  body: 9
+  weak: 12
+  attack: 13
+frames:
+  idle:
+    - "   /=======\\   "
+    - "  |   O O   |  "
+    - "  |    ^    |  "
+    - "   \\_____/   "
+    - "               "
+  attack:
+    - "   /=======\\   "
+    - "  |   > <   |  "
+    - "  |    ^    |  "
+    - "   \\==O==/   "
+    - "      |        "
+  hit:
+    - "   /=======\\   "
+    - "  |   X X   |  "
+    - "  |    ^    |  "
+    - "   \\_____/   "
+    - "               "
+  death:
+    - "   /=======\\   "
+    - "  |   * *   |  "
+    - "  |    *    |  "
+    - "   \\*****/   "
+    - "    *****      "

@@ -1,0 +1,34 @@
+# Level 1 — SYSOP
+# Complete example level configuration.
+# Copy to content/levels/level01.yaml when implementing.
+
+id: 1
+name: SYSOP
+music_track: track_01
+star_speed: [1, 2, 3]
+spawn_interval: 45
+max_enemies: 8
+wave_quota: 25
+
+enemy_weights:
+  grunt: 70
+  weaver: 20
+  gunner: 10
+  tank: 0
+  mine: 0
+
+obstacle_density: 0.02
+powerup_drop_chance: 0.12
+
+boss_id: sysop
+perfect_clear_bonus: 5000
+speed_multiplier: 1.0
+
+# Phase 2: optional formation entry before free spawn
+# formation_script:
+#   - tick: 60
+#     pattern: v_formation
+#     count: 5
+#   - tick: 300
+#     pattern: line
+#     count: 7

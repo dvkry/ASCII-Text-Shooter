@@ -1,0 +1,18 @@
+id: 5
+name: WAREZ
+music_track: track_03
+star_speed: [2, 4, 5]
+spawn_interval: 36
+max_enemies: 12
+wave_quota: 45
+enemy_weights:
+  grunt: 40
+  weaver: 20
+  gunner: 25
+  tank: 10
+  mine: 5
+obstacle_density: 0.06
+powerup_drop_chance: 0.12
+boss_id: warez
+perfect_clear_bonus: 7000
+speed_multiplier: 1.20

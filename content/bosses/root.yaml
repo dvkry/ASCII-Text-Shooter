@@ -1,0 +1,63 @@
+id: root
+name: "Root Access"
+width: 21
+height: 9
+hp: 175
+bonus_points: 7500
+intro_taunt: "SUDO DESTROY PLAYER"
+weak_point:
+  x: 10
+  y: 2
+  char: "O"
+  damage_multiplier: 2.0
+attacks:
+  - spray
+  - aimed
+  - spawn
+attack_interval_ticks: 60
+move_speed: 2
+colors:
+  body: 10
+  weak: 12
+  attack: 13
+frames:
+  idle:
+    - "       .-------.       "
+    - "      /  O     O  \\      "
+    - "     |      ^      |     "
+    - "     |    \\___/    |     "
+    - "    /|  ROOT ACCESS |\\    "
+    - "   |    PRIVILEGES   |   "
+    - "    \\_______________/    "
+    - "                         "
+    - "                         "
+  attack:
+    - "       .-------.       "
+    - "      /  >     <  \\      "
+    - "     |      ^      |     "
+    - "     |    \\=O=/    |     "
+    - "    /|  ROOT ACCESS |\\    "
+    - "   |    >>>>>>>>>    |   "
+    - "    \\_______|_______/    "
+    - "            |             "
+    - "                         "
+  hit:
+    - "       .-------.       "
+    - "      /  X     X  \\      "
+    - "     |      ^      |     "
+    - "     |    \\***/    |     "
+    - "    /|  ROOT ACCESS |\\    "
+    - "   |    PRIVILEGES   |   "
+    - "    \\_______________/    "
+    - "                         "
+    - "                         "
+  death:
+    - "       .-------.       "
+    - "      /  *     *  \\      "
+    - "     |      *      |     "
+    - "     |    \\***/    |     "
+    - "    /| *ROOT GRANT* |\\    "
+    - "   |   *PRIVILEGES*  |   "
+    - "    \\***************/    "
+    - "       ***********        "
+    - "                         "

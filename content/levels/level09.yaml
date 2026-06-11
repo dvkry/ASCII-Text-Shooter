@@ -1,0 +1,18 @@
+id: 9
+name: ROOT
+music_track: track_05
+star_speed: [4, 5, 7]
+spawn_interval: 28
+max_enemies: 18
+wave_quota: 65
+enemy_weights:
+  grunt: 20
+  weaver: 15
+  gunner: 30
+  tank: 25
+  mine: 10
+obstacle_density: 0.10
+powerup_drop_chance: 0.12
+boss_id: root
+perfect_clear_bonus: 9000
+speed_multiplier: 1.40

@@ -1,0 +1,133 @@
+# Level configuration schema for ASCII Text Shooter
+# All levels: content/levels/levelNN.yaml
+
+$id: level.schema
+type: object
+required:
+  - id
+  - name
+  - music_track
+  - star_speed
+  - spawn_interval
+  - max_enemies
+  - wave_quota
+  - enemy_weights
+  - boss_id
+  - perfect_clear_bonus
+
+properties:
+  id:
+    type: integer
+    minimum: 1
+    maximum: 10
+    description: Level number (1-10)
+
+  name:
+    type: string
+    maxLength: 16
+    description: BBS-themed display name (e.g. SYSOP, MODEM)
+
+  music_track:
+    type: string
+    enum: [track_01, track_02, track_03, track_04, track_05]
+    description: Chiptune track ID
+
+  star_speed:
+    type: array
+    items:
+      type: integer
+      minimum: 1
+      maximum: 10
+    minItems: 3
+    maxItems: 3
+    description: Parallax scroll speeds for layers 1-3 (cells per 60 ticks)
+
+  spawn_interval:
+    type: integer
+    minimum: 15
+    maximum: 60
+    description: Base ticks between enemy spawns (~60 Hz)
+
+  max_enemies:
+    type: integer
+    minimum: 4
+    maximum: 24
+    description: Maximum simultaneous enemies on screen
+
+  wave_quota:
+    type: integer
+    minimum: 10
+    maximum: 100
+    description: Enemies to destroy before boss triggers
+
+  enemy_weights:
+    type: object
+    required: [grunt, weaver, gunner, tank, mine]
+    properties:
+      grunt:
+        type: integer
+        minimum: 0
+        maximum: 100
+      weaver:
+        type: integer
+        minimum: 0
+        maximum: 100
+      gunner:
+        type: integer
+        minimum: 0
+        maximum: 100
+      tank:
+        type: integer
+        minimum: 0
+        maximum: 100
+      mine:
+        type: integer
+        minimum: 0
+        maximum: 100
+    description: Relative spawn weights (need not sum to 100)
+
+  obstacle_density:
+    type: number
+    minimum: 0
+    maximum: 0.25
+    default: 0.05
+    description: Per-spawn probability of asteroid obstacle
+
+  powerup_drop_chance:
+    type: number
+    minimum: 0
+    maximum: 0.5
+    default: 0.12
+    description: Probability an enemy drops a powerup on death
+
+  boss_id:
+    type: string
+    pattern: "^boss_[a-z]+$"
+    description: References content/bosses/{id}.yaml (without extension)
+
+  perfect_clear_bonus:
+    type: integer
+    minimum: 1000
+    maximum: 20000
+    description: Bonus points if player takes no damage during level
+
+  speed_multiplier:
+    type: number
+    minimum: 1.0
+    maximum: 2.0
+    default: 1.0
+    description: Optional override; otherwise computed from level id
+
+  formation_script:
+    type: array
+    items:
+      type: object
+      properties:
+        tick:
+          type: integer
+        pattern:
+          type: string
+          enum: [v_formation, line, pincer, random]
+        count:
+          type: integer
+    description: Phase 2 optional timed spawn patterns

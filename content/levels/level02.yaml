@@ -1,0 +1,18 @@
+id: 2
+name: MODEM
+music_track: track_01
+star_speed: [1, 2, 4]
+spawn_interval: 42
+max_enemies: 10
+wave_quota: 30
+enemy_weights:
+  grunt: 60
+  weaver: 25
+  gunner: 15
+  tank: 0
+  mine: 0
+obstacle_density: 0.03
+powerup_drop_chance: 0.12
+boss_id: modem
+perfect_clear_bonus: 5500
+speed_multiplier: 1.05

@@ -1,0 +1,18 @@
+id: 6
+name: ANSI
+music_track: track_03
+star_speed: [3, 4, 6]
+spawn_interval: 34
+max_enemies: 14
+wave_quota: 50
+enemy_weights:
+  grunt: 35
+  weaver: 20
+  gunner: 25
+  tank: 15
+  mine: 5
+obstacle_density: 0.07
+powerup_drop_chance: 0.12
+boss_id: ansi
+perfect_clear_bonus: 7500
+speed_multiplier: 1.25

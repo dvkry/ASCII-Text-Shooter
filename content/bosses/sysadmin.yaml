@@ -1,0 +1,74 @@
+# Boss 10 — Final SysAdmin
+
+id: sysadmin
+name: "Final SysAdmin"
+width: 23
+height: 9
+hp: 200
+bonus_points: 10000
+intro_taunt: "YOU HAVE BEEN LOGGED."
+
+weak_point:
+  x: 11
+  y: 2
+  char: "^"
+  damage_multiplier: 2.0
+
+attacks:
+  - spray
+  - aimed
+  - spawn
+  - sweep
+
+attack_interval_ticks: 60
+move_speed: 2
+
+colors:
+  body: 9
+  weak: 12
+  attack: 13
+
+frames:
+  idle:
+    - "       .-------.       "
+    - "      /  O   O  \\      "
+    - "     |     ^     |     "
+    - "     |   \\___/   |     "
+    - "    /|  ACCESS   |\\    "
+    - "   |   DENIED     |    "
+    - "    \\_____________/    "
+    - "                       "
+    - "                       "
+
+  attack:
+    - "       .-------.       "
+    - "      /  >   <  \\      "
+    - "     |     ^     |     "
+    - "     |   \\=O=/   |     "
+    - "    /|  ACCESS   |\\    "
+    - "   |   >>>>>>     |    "
+    - "    \\_____|_______/    "
+    - "          |            "
+    - "                       "
+
+  hit:
+    - "       .-------.       "
+    - "      /  X   X  \\      "
+    - "     |     ^     |     "
+    - "     |   \\*** /   |     "
+    - "    /|  ACCESS   |\\    "
+    - "   |   DENIED     |    "
+    - "    \\_____________/    "
+    - "                       "
+    - "                       "
+
+  death:
+    - "       .-------.       "
+    - "      /  *   *  \\      "
+    - "     |     *     |     "
+    - "     |   \\***/   |     "
+    - "    /|  *ACCESS* |\\    "
+    - "   |   *GRANTED*  |    "
+    - "    \\*************/    "
+    - "      *********        "
+    - "                       "

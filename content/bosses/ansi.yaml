@@ -1,0 +1,54 @@
+id: ansi
+name: "ANSI Artillery"
+width: 19
+height: 7
+hp: 115
+bonus_points: 5500
+intro_taunt: "ART ATTACK INCOMING!"
+weak_point:
+  x: 9
+  y: 2
+  char: "O"
+  damage_multiplier: 2.0
+attacks:
+  - spray
+  - aimed
+attack_interval_ticks: 75
+move_speed: 1
+colors:
+  body: 13
+  weak: 12
+  attack: 14
+frames:
+  idle:
+    - "     /=========\\     "
+    - "    |   O   O   |    "
+    - "    |     ^     |    "
+    - "   /|    ___    |\\   "
+    - "  |     |+=+|     |  "
+    - "   \\_____________/   "
+    - "                     "
+  attack:
+    - "     /=========\\     "
+    - "    |   >   <   |    "
+    - "    |     ^     |    "
+    - "   /|    \\O/    |\\   "
+    - "  |     |+=+|     |  "
+    - "   \\_____|_______/   "
+    - "          |           "
+  hit:
+    - "     /=========\\     "
+    - "    |   X   X   |    "
+    - "    |     ^     |    "
+    - "   /|    /***   |\\   "
+    - "  |     |+=+|     |  "
+    - "   \\_____________/   "
+    - "                     "
+  death:
+    - "     /=========\\     "
+    - "    |   *   *   |    "
+    - "    |     *     |    "
+    - "   /|    \\***/  |\\   "
+    - "  |    *|+=+|*    |  "
+    - "   \\*************/   "
+    - "      *********       "

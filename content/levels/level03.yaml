@@ -1,0 +1,18 @@
+id: 3
+name: BAUD
+music_track: track_02
+star_speed: [2, 3, 4]
+spawn_interval: 40
+max_enemies: 10
+wave_quota: 35
+enemy_weights:
+  grunt: 50
+  weaver: 25
+  gunner: 20
+  tank: 5
+  mine: 0
+obstacle_density: 0.04
+powerup_drop_chance: 0.12
+boss_id: baud
+perfect_clear_bonus: 6000
+speed_multiplier: 1.10

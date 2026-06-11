@@ -1,0 +1,59 @@
+id: phreak
+name: "Phreak Phantom"
+width: 21
+height: 8
+hp: 150
+bonus_points: 6500
+intro_taunt: "PHREAK OUT!"
+weak_point:
+  x: 10
+  y: 1
+  char: "O"
+  damage_multiplier: 2.0
+attacks:
+  - spray
+  - aimed
+  - spawn
+attack_interval_ticks: 65
+move_speed: 2
+colors:
+  body: 5
+  weak: 12
+  attack: 13
+frames:
+  idle:
+    - "      .---------.      "
+    - "     /   O   O   \\     "
+    - "    |      ^      |    "
+    - "    |    \\___/    |    "
+    - "   /|   PHREAK    |\\   "
+    - "  |    \\_______/    |  "
+    - "   \\_______________/   "
+    - "                       "
+  attack:
+    - "      .---------.      "
+    - "     /   >   <   \\     "
+    - "    |      ^      |    "
+    - "    |    \\=O=/    |    "
+    - "   /|   PHREAK    |\\   "
+    - "  |    \\___|___/    |  "
+    - "   \\_______|_______/   "
+    - "           |            "
+  hit:
+    - "      .---------.      "
+    - "     /   X   X   \\     "
+    - "    |      ^      |    "
+    - "    |    \\***/    |    "
+    - "   /|   PHREAK    |\\   "
+    - "  |    \\_______/    |  "
+    - "   \\_______________/   "
+    - "                       "
+  death:
+    - "      .---------.      "
+    - "     /   *   *   \\     "
+    - "    |      *      |    "
+    - "    |    \\***/    |    "
+    - "   /|  *PHREAK*   |\\   "
+    - "  |   \\*********/   |  "
+    - "   \\***************/   "
+    - "       *********        "

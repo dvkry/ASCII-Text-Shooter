@@ -1,0 +1,141 @@
+# Boss configuration schema for ASCII Text Shooter
+# Files: content/bosses/{id}.yaml
+
+$id: boss.schema
+type: object
+required:
+  - id
+  - name
+  - width
+  - height
+  - hp
+  - bonus_points
+  - weak_point
+  - attacks
+  - frames
+
+properties:
+  id:
+    type: string
+    pattern: "^[a-z][a-z0-9_]*$"
+    description: Unique boss identifier (e.g. sysop)
+
+  name:
+    type: string
+    maxLength: 24
+    description: Display name shown during intro
+
+  width:
+    type: integer
+    minimum: 5
+    maximum: 40
+    description: Art width in cells (all frame rows must match)
+
+  height:
+    type: integer
+    minimum: 3
+    maximum: 15
+    description: Art height in rows
+
+  hp:
+    type: integer
+    minimum: 20
+    maximum: 500
+    description: Total boss hit points
+
+  bonus_points:
+    type: integer
+    minimum: 1000
+    maximum: 20000
+    description: Score awarded on defeat
+
+  intro_taunt:
+    type: string
+    maxLength: 40
+    description: One-line taunt during boss intro (typing effect)
+
+  weak_point:
+    type: object
+    required: [x, y, char]
+    properties:
+      x:
+        type: integer
+        minimum: 0
+        description: Column offset from boss anchor (0-based)
+      y:
+        type: integer
+        minimum: 0
+        description: Row offset from boss anchor (0-based)
+      char:
+        type: string
+        minLength: 1
+        maxLength: 1
+        description: Character at weak point (must match frame art)
+      damage_multiplier:
+        type: number
+        default: 2.0
+
+  attacks:
+    type: array
+    items:
+      type: string
+      enum: [spray, aimed, spawn, sweep]
+    minItems: 1
+    description: Attack patterns cycled during fight
+
+  attack_interval_ticks:
+    type: integer
+    minimum: 30
+    maximum: 180
+    default: 90
+    description: Ticks between attack pattern executions
+
+  move_speed:
+    type: integer
+    minimum: 0
+    maximum: 2
+    default: 1
+    description: Horizontal cells per tick during sweep
+
+  frames:
+    type: object
+    required: [idle]
+    properties:
+      idle:
+        $ref: "#/$defs/frameSet"
+      attack:
+        $ref: "#/$defs/frameSet"
+      hit:
+        $ref: "#/$defs/frameSet"
+      death:
+        $ref: "#/$defs/frameSet"
+    description: Named animation states; each is array of row strings
+
+  colors:
+    type: object
+    properties:
+      body:
+        type: integer
+        minimum: 0
+        maximum: 15
+        default: 9
+      weak:
+        type: integer
+        minimum: 0
+        maximum: 15
+        default: 12
+      attack:
+        type: integer
+        minimum: 0
+        maximum: 15
+        default: 13
+
+$defs:
+  frameSet:
+    type: array
+    items:
+      type: string
+      minLength: 1
+      maxLength: 40
+    minItems: 1
+    description: ASCII art rows; space = transparent; width must equal boss.width

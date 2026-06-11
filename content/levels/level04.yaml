@@ -1,0 +1,18 @@
+id: 4
+name: UPLOAD
+music_track: track_02
+star_speed: [2, 3, 5]
+spawn_interval: 38
+max_enemies: 12
+wave_quota: 40
+enemy_weights:
+  grunt: 45
+  weaver: 25
+  gunner: 20
+  tank: 10
+  mine: 0
+obstacle_density: 0.05
+powerup_drop_chance: 0.12
+boss_id: upload
+perfect_clear_bonus: 6500
+speed_multiplier: 1.15

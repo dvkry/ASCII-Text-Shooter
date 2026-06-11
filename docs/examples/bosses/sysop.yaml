@@ -1,0 +1,57 @@
+# Boss 1 — The SysOp
+# Complete example boss with multi-frame ASCII art.
+# Copy to content/bosses/sysop.yaml when implementing.
+
+id: sysop
+name: "The SysOp"
+width: 13
+height: 5
+hp: 50
+bonus_points: 3000
+intro_taunt: "ACCESS DENIED, USER."
+
+weak_point:
+  x: 6
+  y: 1
+  char: "O"
+  damage_multiplier: 2.0
+
+attacks:
+  - spray
+
+attack_interval_ticks: 90
+move_speed: 1
+
+colors:
+  body: 9      # bright blue
+  weak: 12     # bright red
+  attack: 13   # bright magenta
+
+frames:
+  idle:
+    - "   /=====\\   "
+    - "  |  O O  |  "
+    - "  |   ^   |  "
+    - "   \\___/   "
+    - "             "
+
+  attack:
+    - "   /=====\\   "
+    - "  |  > <  |  "
+    - "  |   ^   |  "
+    - "   \\===O/   "
+    - "      |      "
+
+  hit:
+    - "   /=====\\   "
+    - "  |  X X  |  "
+    - "  |   ^   |  "
+    - "   \\___/   "
+    - "             "
+
+  death:
+    - "   /=====\\   "
+    - "  |  * *  |  "
+    - "  |   *   |  "
+    - "   \\*** /   "
+    - "    *****    "

@@ -1,0 +1,18 @@
+id: 7
+name: RIP
+music_track: track_04
+star_speed: [3, 4, 6]
+spawn_interval: 32
+max_enemies: 16
+wave_quota: 55
+enemy_weights:
+  grunt: 30
+  weaver: 20
+  gunner: 25
+  tank: 20
+  mine: 5
+obstacle_density: 0.08
+powerup_drop_chance: 0.12
+boss_id: rip
+perfect_clear_bonus: 8000
+speed_multiplier: 1.30

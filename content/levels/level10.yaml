@@ -1,0 +1,18 @@
+id: 10
+name: SYSADMIN
+music_track: track_05
+star_speed: [4, 6, 8]
+spawn_interval: 26
+max_enemies: 20
+wave_quota: 70
+enemy_weights:
+  grunt: 15
+  weaver: 10
+  gunner: 30
+  tank: 30
+  mine: 15
+obstacle_density: 0.12
+powerup_drop_chance: 0.12
+boss_id: sysadmin
+perfect_clear_bonus: 10000
+speed_multiplier: 1.45
